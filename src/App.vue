@@ -1,17 +1,15 @@
 <template>
   <div id="app">
-    <img alt="Vue logo" src="./assets/logo.png">
-    <HelloWorld msg="Welcome to Your Vue.js App"/>
+    <LogViewer :rawLog="logContent" />
   </div>
 </template>
 
 <script>
-import HelloWorld from './components/HelloWorld.vue'
-
+import LogViewer from './components/LogViewer.vue';
 export default {
   name: 'App',
   components: {
-    HelloWorld
+    LogViewer
   }
 }
 </script>
